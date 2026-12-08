@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Google Tasks Plugin">
+  <defs>
+    <linearGradient id="bg" x1="14" y1="14" x2="114" y2="114" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4285F4"/>
+      <stop offset="100%" stop-color="#1A56DB"/>
+    </linearGradient>
+    <linearGradient id="bolt" x1="82" y1="70" x2="110" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDE047"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+  <!-- 10% safe margin baked in (14..114) -->
+  <rect x="14" y="14" width="100" height="100" rx="26" fill="url(#bg)"/>
+  <!-- Circular task check ring -->
+  <circle cx="62" cy="64" r="30" fill="none" stroke="#FFFFFF" stroke-width="7.5" stroke-opacity="0.28"/>
+  <!-- Crisp checkmark -->
+  <path d="M44 65.5 L57 78.5 L87 46" fill="none" stroke="#FFFFFF" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Fast batch lightning badge -->
+  <circle cx="96" cy="94" r="18" fill="#0F172A" fill-opacity="0.92"/>
+  <path d="M98.5 81 L88.5 95 H95.5 L93.5 107 L103.5 93 H96.5 Z" fill="url(#bolt)"/>
+</svg>

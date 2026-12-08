@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "pluginRoot": ".",
+  "categories": ["productivity"],
+  "tags": [
+    "google-tasks",
+    "google-calendar",
+    "tasks",
+    "todo",
+    "batch",
+    "mcp"
+  ],
+  "platforms": ["darwin", "linux", "win32"],
+  "releaseAsset": "gtasks.tar.gz",
+  "preservePaths": []
+}

@@ -1,0 +1,19 @@
+# Secrets & local OAuth tokens (never commit!)
+credentials.json
+client_secret*.json
+token.json
+.env
+.env.*
+
+# Python bytecode & test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# Release artifacts & OS metadata
+dist/
+*.tar.gz
+*.zip
+.DS_Store
+Thumbs.db
