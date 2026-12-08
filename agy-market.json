@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "pluginRoot": ".",
-  "categories": ["productivity"],
+  "categories": ["productivity", "mcp-integrations"],
   "tags": [
     "google-tasks",
     "google-calendar",

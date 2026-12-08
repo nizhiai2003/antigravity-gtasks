@@ -1,15 +1,25 @@
 {
   "name": "gtasks",
-  "displayName": "Google Tasks",
-  "version": "0.1.0",
+  "displayName": "Google Tasks · 谷歌任务",
+  "version": "0.1.1",
   "description": "Zero-dependency Google Tasks plugin for Antigravity — batch-create, update, check off, organize, and sync native checkable tasks directly into Google Calendar in seconds.",
   "logo": "assets/logo.svg",
+  "license": "MIT",
   "author": {
     "name": "Nizhiai",
     "url": "https://github.com/nizhiai2003"
   },
   "homepage": "https://github.com/nizhiai2003/antigravity-gtasks",
   "repository": "https://github.com/nizhiai2003/antigravity-gtasks",
+  "keywords": [
+    "google-tasks",
+    "google-calendar",
+    "tasks",
+    "todo",
+    "batch",
+    "mcp",
+    "productivity"
+  ],
   "suggestedPrompts": [
     "Batch-import the tasks from this schedule image into my Google Tasks",
     "Show all my incomplete Google Tasks due this week",
